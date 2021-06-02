@@ -5,12 +5,11 @@
 * Logged in users can mark a trail as completed on a certain date.
 * Logged in users can submit reviews for trails.
 * Logged in users can submit photos for trails.
-* Logged in users can add a trail to a list.
-* Logged in users can remove a trail from a list.
 
 ## 2. Lists
 * Logged in users can create new lists.
 * Logged in users can add a trail to their list.
+* Logged in users can remove a trail from their lists.
 * (Bonus) Blog mode when viewing a list.
 
 ## 3. Trail Search
@@ -21,3 +20,5 @@
 ## 4. Trail Creator
 * All users can view and search for created trails
 * Logged in users can create trails
+* Logged in users can update trails
+* Logged in users can delete trails
