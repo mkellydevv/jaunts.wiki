@@ -1,4 +1,4 @@
-![Schema: https://ibb.co/NjZ8Hn2](https://i.ibb.co/Z8Wnk1z/schema.png)
+![Schema: https://ibb.co/vjWvy4F](https://i.ibb.co/nLy8dMG/schema.png)
 
 Table trails {
   id int [pk]
@@ -8,6 +8,8 @@ Table trails {
 Table users {
   id int [pk]
   username varchar
+  email varchar
+  hashedPassword varchar
 }
 
 Table jaunts {
