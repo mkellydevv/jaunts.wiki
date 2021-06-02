@@ -1,4 +1,4 @@
-[Schema](https://ibb.co/NjZ8Hn2)
+![Schema](https://ibb.co/NjZ8Hn2)
 
 Table trails {
   id int [pk]
