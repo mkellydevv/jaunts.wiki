@@ -8,7 +8,7 @@ Jaunts, an AllTrails clone, is a trail viewing website where users can plan trip
 
 List of features needed for the minimum viable product (MVP).
 
-## [User Stories]
+## User Stories
 
 List of user stories for each feature and their respective acceptance criteria.
 
@@ -27,7 +27,7 @@ Routes that return an HTML page that the user can interact with.
 
 [Feature List]: ./MVP-Feature-List
 
-[User Stories]: ./user-stories
+
 
 [Database Schema]: ./database-schema
 
