@@ -17,7 +17,7 @@
 * All users can select from this list to view specific trails.
 * All users can filter displayed trails by other attributes (difficulty, length).
 
-## (Bonus) 5. Trail Creator
+## 4. Trail Creator
 * All users can view and search for created trails
 * Logged in users can create trails
 * Logged in users can update trails
