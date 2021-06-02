@@ -1,8 +1,5 @@
 # MVP List
 
-Trail columns:
-curated bool
-
 ## 1. Trails
 * All users can view trail info pages.
 * Logged in users can mark a trail as completed on a certain date.
@@ -14,8 +11,13 @@ curated bool
 ## 2. Lists
 * Logged in users can create new lists.
 * Logged in users can add a trail to their list.
+* (Bonus) Blog mode when viewing a list.
 
 ## 3. Trail Search
 * All users can view a dynamic list of trails based primarily on location.
 * All users can select from this list to view specific trails.
 * All users can filter displayed trails by other attributes (difficulty, length).
+
+## 4. Trail Creator
+* All users can view and search for created trails
+* Logged in users can create trails
