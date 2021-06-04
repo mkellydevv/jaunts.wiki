@@ -27,18 +27,14 @@ Table users {
 
 Table jaunts {
   id int [pk]
-  trailId int [ref: > trails.id] 
-  completed Enum
-  completedOn datetime
+  trail_id int [ref: > trails.id]
+  list_id int [ref: > lists.id]
+  completed boolean
   review varchar
   rating int
   blurb varchar
-}
-
-Table jaunts_lists {
-  jauntId int [ref: > lists.id] 
-  listId int [ref: > jaunts.id]
-  order int
+  start_date date
+  end_date date
 }
 
 Table lists {
