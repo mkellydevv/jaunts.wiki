@@ -2,7 +2,19 @@
 
 Table trails {
   id int [pk]
+  name varchar
+  region varchar
   curated boolean
+  overview varchar
+  description varchar
+  difficulty Enum
+  length float
+  elevation_gain int
+  route_type Enum
+  duration_hours int
+  duration_minutes int
+  default_rating int
+  default_weighting int
 }
 
 Table users {
@@ -14,7 +26,6 @@ Table users {
 
 Table jaunts {
   id int [pk]
-  userId int [ref: > users.id]
   trailId int [ref: > trails.id] 
   completed Enum
   completedOn datetime
@@ -34,4 +45,10 @@ Table lists {
   userId int [ref: > users.id]
   name varchar
   blurb varchar
+}
+
+Table tags {
+  id int [pk]
+  trailId int [ref: > trails.id]
+  name varchar
 }
