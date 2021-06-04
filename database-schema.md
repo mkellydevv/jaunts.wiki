@@ -2,6 +2,7 @@
 
 Table trails {
   id int [pk]
+  userId int [ref: > users.id]
   name varchar
   region varchar
   curated boolean
