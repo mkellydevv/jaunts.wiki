@@ -46,6 +46,10 @@ Table lists {
 
 Table tags {
   id int [pk]
-  trailId int [ref: > trails.id]
   name varchar
+}
+
+Table tags_trails {
+  tag_id int [ref: > tags.id]
+  trail_id int [ref: > trails.id]
 }
