@@ -2,6 +2,8 @@
 
 This example website is based off of [AllTrails.com](alltrails.com).
 
+Live Link: [jaunts-99.herokuapp.com](https://jaunts-99.herokuapp.com)
+
 Jaunts, an AllTrails clone, is a trail viewing website where users can plan trips and keep track of visited trails. 
 
 ## [Feature List]
